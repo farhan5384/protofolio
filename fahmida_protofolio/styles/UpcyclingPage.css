@@ -1,0 +1,201 @@
+/* UpcyclingPage.css */
+
+.upcycling-page-layout {
+    min-height: 100vh;
+    background-color: #ffffff;
+    color: #1a1a1a;
+    font-family: 'Inter', -apple-system, sans-serif;
+}
+
+.upcycling-main-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 120px 20px 60px;
+}
+
+.upcycling-header {
+    text-align: center;
+    margin-bottom: 60px;
+    animation: fadeIn 0.8s ease-out;
+}
+
+.upcycling-header h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.upcycling-header p {
+    color: #666;
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.instagram-promo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+.insta-icon {
+    color: #E1306C;
+    transition: transform 0.3s ease;
+}
+
+.insta-icon:hover {
+    transform: scale(1.2);
+}
+
+/* Grid Layout */
+.upcycling-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 40px;
+}
+
+.upcycling-card {
+    background: #fff;
+    border-radius: 0;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    animation: fadeInUp 0.6s ease-out both;
+}
+
+.upcycling-image-wrapper {
+    position: relative;
+    aspect-ratio: 4/5;
+    overflow: hidden;
+    background: #f5f5f5;
+}
+
+.upcycling-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.upcycling-card:hover .upcycling-image {
+    transform: scale(1.05);
+}
+
+.upcycling-info {
+    padding: 20px 0;
+}
+
+.upcycling-title {
+    font-size: 1.3rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.upcycling-description {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.insta-link-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #1a1a1a;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 4px;
+    transition: border-color 0.3s;
+}
+
+.insta-link-btn:hover {
+    border-color: #E1306C;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Navbar & Global styles */
+.upcycling-page-layout .navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.98);
+    border-bottom: 1px solid #f0f0f0;
+    padding: 1rem 0;
+}
+
+.upcycling-page-layout .nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.upcycling-page-layout .logo-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #6366f1;
+}
+
+.upcycling-page-layout .nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.upcycling-page-layout .nav-link {
+    text-decoration: none;
+    color: #333;
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .upcycling-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .upcycling-header h1 {
+        font-size: 2rem;
+    }
+}
